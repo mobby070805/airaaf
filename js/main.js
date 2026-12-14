@@ -1,5 +1,5 @@
 /* =========================================================
-   AIRAAF — Phase 1 behaviour (no animation library).
+   AIRAAF: Phase 1 behaviour (no animation library).
    Mobile menu, sticky-nav state, current-section link, footer year.
    ========================================================= */
 (() => {
@@ -31,6 +31,28 @@
   const footer = document.querySelector('.site-footer');
   const setFooterH = () => document.documentElement.style.setProperty('--footer-h', footer.offsetHeight + 'px');
   new ResizeObserver(setFooterH).observe(footer); setFooterH();
+
+  // Image card sliders (phones and tablets): glide to the next card every few seconds and
+  // loop back after the last one. They wait while the visitor touches them, while they are
+  // off screen, and never move for visitors who ask for reduced motion. On desktop the cards
+  // sit in a grid with nothing to scroll, so this does nothing there.
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll('.craft-grid, .why-grid').forEach(track => {
+    const STEP_MS = 3500, PAUSE_AFTER_TOUCH_MS = 6000;
+    let onScreen = false, holdUntil = 0;
+    const hold = () => { holdUntil = Date.now() + PAUSE_AFTER_TOUCH_MS; };
+    ['pointerdown', 'touchstart', 'wheel', 'keydown', 'focusin'].forEach(type => track.addEventListener(type, hold, { passive: true }));
+    new IntersectionObserver(([entry]) => { onScreen = entry.isIntersecting; }, { threshold: 0.5 }).observe(track);
+
+    setInterval(() => {
+      const max = track.scrollWidth - track.clientWidth;
+      if (!onScreen || document.hidden || reduceMotion.matches || max < 4 || Date.now() < holdUntil) return;
+      const edge = track.getBoundingClientRect().left + (parseFloat(getComputedStyle(track).scrollPaddingLeft) || 0);
+      const stops = [...track.children].map(card => card.getBoundingClientRect().left - edge + track.scrollLeft);
+      const next = stops.find(left => left > track.scrollLeft + 4);
+      track.scrollTo({ left: next === undefined || track.scrollLeft >= max - 4 ? 0 : Math.min(next, max), behavior: 'smooth' });
+    }, STEP_MS);
+  });
 
   // Underline the nav link whose section is under the top third of the screen
   if (!links.length) return;

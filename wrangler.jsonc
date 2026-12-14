@@ -4,7 +4,7 @@
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./",
-    "html_handling": "auto-trailing-slash",
+    "html_handling": "drop-trailing-slash",   // /about, /contact, /categories (no slash at the end)
     "not_found_handling": "404-page"
   }
 }

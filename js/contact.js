@@ -41,7 +41,7 @@
                   ['Product category', text('category')], ['Enquiry type', text('enquiry')]]
       .filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`);
     const body = `${rows.join('\n')}\n\n${text('message')}\n`;
-    const subject = `Project enquiry${text('category') ? ' – ' + text('category') : ''} – ${text('name')}`;
+    const subject = `Project enquiry${text('category') ? ' | ' + text('category') : ''} | ${text('name')}`;
     location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     status.hidden = false;
     status.classList.remove('is-error');
