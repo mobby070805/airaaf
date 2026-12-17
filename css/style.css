@@ -4,8 +4,9 @@
    Motion: CSS hover/focus transitions only (Phase 2 adds animation).
    ========================================================= */
 :root {
-  --cta: #2F5A55;        /* primary call-to-action (juniper teal) */
-  --cta-hover: #244743;
+  --cta: #FFFFFF;        /* primary call-to-action (white) */
+  --cta-hover: #FBF4EC;  /* warm cream on hover */
+  --cta-text: #1C1411;
   /* colour */
   --ivory: #F3EEE6;
   --ivory-2: #ECE5DA;
@@ -84,18 +85,21 @@ address { font-style: normal; }
 .btn:hover svg { transform: translateX(4px); }
 .btn-sm { min-height: 42px; padding: 0 22px; font-size: .72rem; }
 /* Primary call-to-action */
-.btn-dark { background: var(--cta); color: #FBF4EC; }
-.btn-dark:hover { background: var(--cta-hover); color: #FBF4EC; }
+.btn-dark { background: var(--cta); color: var(--cta-text); border-color: rgba(48, 35, 30, .16); }
+.btn-dark:hover { background: var(--cta-hover); color: var(--cta-text); border-color: rgba(138, 67, 32, .35); }
 .btn-line { border-color: rgba(48,35,30,.4); color: var(--espresso); }
 .btn-line:hover { background: var(--espresso); color: var(--ivory); border-color: var(--espresso); }
-/* Primary CTA: rounded pill, juniper teal, text as written, arrow that nudges on hover */
+/* Primary CTA: white rounded pill, text as written, brown arrow that nudges on hover */
 .btn.btn-dark {
-  border-radius: 999px; text-transform: none; letter-spacing: .01em; font-weight: 500; gap: 16px;
+  border-radius: 999px; text-transform: none; letter-spacing: .01em; gap: 16px;
   min-height: clamp(50px, 3.7vw, 64px); padding: 0 clamp(28px, 2.4vw, 42px);
   font-size: clamp(.95rem, 1.1vw, 1.16rem);
-  box-shadow: 0 10px 22px -14px rgba(47, 90, 85, .8);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(48, 35, 30, .06), 0 12px 26px -14px rgba(60, 30, 14, .45);
 }
-.btn.btn-dark svg { width: 20px; height: 20px; margin: 0; fill: none; stroke: currentColor; stroke-width: 1.6; }
+/* on the dark closing section the white needs no edge */
+.cta .btn.btn-dark { border-color: transparent; box-shadow: 0 14px 30px -14px rgba(0, 0, 0, .6); }
+.btn.btn-dark svg { width: 20px; height: 20px; margin: 0; fill: none; stroke: currentColor; stroke-width: 1.6; color: #8A4320; }
 .btn.btn-dark.btn-sm { min-height: 46px; padding: 0 24px; gap: 12px; font-size: .92rem; }
 .btn.btn-dark.btn-sm svg { width: 17px; height: 17px; }
 .btn.btn-line { border-radius: 999px; }
@@ -429,7 +433,7 @@ address { font-style: normal; }
   appearance: none; -webkit-appearance: none; padding-right: 40px; cursor: pointer;
   background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23963D28' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") right 14px center / 16px no-repeat;
 }
-.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--cta); box-shadow: 0 0 0 3px rgba(47, 90, 85, .14); }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: #8A4320; box-shadow: 0 0 0 3px rgba(138, 67, 32, .14); }
 .field [aria-invalid="true"] { border-color: #B3261E; }
 .form-foot { display: flex; align-items: center; justify-content: space-between; gap: 14px 24px; flex-wrap: wrap; margin-top: clamp(16px, 1.8vw, 26px); }
 .form-note { font-size: .82rem; color: var(--text-2); max-width: 24em; line-height: 1.5; }
