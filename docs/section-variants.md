@@ -17,3 +17,19 @@ Similar sections get a different layout on each page. Pick an unused layout for 
 | /corporate-gifts | Branding options | numbered rows left, photo right (cg-brand) |
 | /corporate-gifts | Festival gifting | dark band, 12-month ribbon, photo + 2-column festival cards (cg-fest) |
 | /corporate-gifts | FAQ | sticky heading left, accordion right (cg-faq) |
+| /categories/leather-bags | Why | 4 photo cards, swipe on phones (cp-details) |
+| /categories/leather-bags | How it works | dark, photo left, ruled steps right (cp-steps-split) |
+| /categories/leather-bags | Range | photo mosaic (cp-wall) |
+| /categories/leather-bags | Compare | table (cp-table) |
+| /categories/leather-bags | Logo | overlapping photos + list (cp-logo) |
+| /categories/leather-bags | FAQ | two equal columns of cards (cp-faq) |
+| /categories/leather-wallets | Why | definition rows left, photo right (cp-why-wallet) |
+| /categories/leather-wallets | How it works | light 4-point timeline (cp-line) |
+| /categories/leather-wallets | Range | 3-photo spread + linked rows (cp-spread, cp-ledger) |
+| /categories/leather-wallets | Buyers | dark overlapping photos + list (cp-logo) |
+| /categories/leather-wallets | FAQ | two equal columns of cards (cp-faq) |
+| /categories/leather-office-goods | Why | icon tiles, 2 per row on phones (cp-tiles) |
+| /categories/leather-office-goods | How it works | dark 2x2 blocks (cp-blocks) |
+| /categories/leather-office-goods | Range | large linked rows (cp-ledger big) |
+| /categories/leather-office-goods | Uses | staggered photos (cp-scenes) |
+| /categories/leather-office-goods | FAQ | two equal columns of cards (cp-faq) |
