@@ -24,3 +24,34 @@
     track.scrollTo({ left: track.scrollLeft >= max - 4 ? 0 : Math.min(track.scrollLeft + step, max), behavior: 'smooth' });
   }, 3000);
 })();
+
+/* Richer design: photo switchers, wallet points, brand-name preview, sections easing in. */
+(() => {
+  const press = (all, one) => all.forEach(b => b.setAttribute('aria-pressed', b === one));
+  // Buttons that show one photo at a time (bag showcase, office uses)
+  document.querySelectorAll('[data-switch]').forEach(box => {
+    box.classList.add('is-live');
+    const buttons = [...box.querySelectorAll('button[aria-controls]')], slides = [...box.querySelectorAll('.cx-slide')];
+    buttons.forEach((b, i) => b.addEventListener('click', () => { press(buttons, b); slides.forEach((s, k) => s.classList.toggle('is-on', k === i)); }));
+  });
+  document.querySelectorAll('[data-spots]').forEach(box => {
+    const buttons = [...box.querySelectorAll('button')], items = [...box.querySelectorAll('li')];
+    buttons.forEach((b, i) => b.addEventListener('click', () => { press(buttons, b); items.forEach((l, k) => l.classList.toggle('is-on', k === i)); }));
+  });
+  // The name stays in the page: nothing typed here is sent anywhere
+  const input = document.getElementById('brand-name'), mark = document.querySelector('.cx-mark');
+  if (input && mark) {
+    input.addEventListener('input', () => { mark.textContent = (input.value.trim() || 'Your Brand').toUpperCase(); });
+    document.querySelectorAll('.cx-opts').forEach(group => {
+      const buttons = [...group.querySelectorAll('button')];
+      buttons.forEach(b => b.addEventListener('click', () => {
+        press(buttons, b);
+        if (b.dataset.pos) { mark.classList.toggle('is-corner', b.dataset.pos === 'corner'); mark.classList.toggle('is-centre', b.dataset.pos === 'centre'); }
+        if (b.dataset.style) mark.classList.toggle('is-emboss', b.dataset.style === 'emboss');
+      }));
+    });
+  }
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const seen = new IntersectionObserver(list => list.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-seen'); seen.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.cp-sec > .container > *').forEach(el => { if (el.getBoundingClientRect().top > innerHeight) { el.classList.add('cx-in'); seen.observe(el); } });
+})();
