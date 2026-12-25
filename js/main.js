@@ -11,6 +11,15 @@
 
   document.getElementById('year').textContent = new Date().getFullYear();
 
+  // Quote buttons carry their choice (product, enquiry type, pieces) to the contact form
+  // through this browser tab, so the address stays a plain /contact
+  document.addEventListener('click', e => {
+    const link = e.target.closest('a[data-category], a[data-enquiry], a[data-items]');
+    if (!link || !link.href) return;
+    const { category, enquiry, items } = link.dataset;
+    try { sessionStorage.setItem('airaaf-enquiry', JSON.stringify({ category, enquiry, items })); } catch { /* storage blocked: the form opens empty */ }
+  });
+
   // Hairline + soft shadow once the page scrolls
   const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 8);
   addEventListener('scroll', onScroll, { passive: true });

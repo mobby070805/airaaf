@@ -51,6 +51,8 @@ body {
 }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; text-decoration: none; }
+/* cards whose page is not built yet: no link, so nothing reacts to the pointer */
+a:not([href]) { cursor: default; pointer-events: none; }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.08; letter-spacing: -.012em; margin: 0; }
 h2 { font-size: var(--fs-h2); }

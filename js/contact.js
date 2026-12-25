@@ -1,5 +1,5 @@
-/* Contact form: pre-selects the category / enquiry type passed in the link
-   (e.g. contact.html?category=Leather%20Bags) and, on submit, opens the
+/* Contact form: pre-selects the category / enquiry type of the button that was
+   clicked (main.js keeps it in sessionStorage) and, on submit, opens the
    visitor's email app with the enquiry written out. No data leaves the
    browser until the visitor sends that email themselves. */
 (() => {
@@ -7,6 +7,12 @@
   if (!form) return;
   const status = form.querySelector('.form-status');
   const params = new URLSearchParams(location.search);
+  let saved = {};
+  try {
+    saved = JSON.parse(sessionStorage.getItem('airaaf-enquiry')) || {};
+    sessionStorage.removeItem('airaaf-enquiry');
+  } catch { /* nothing saved */ }
+  const chosen = name => saved[name] || params.get(name);
 
   const preselect = (name, value) => {
     const select = form.elements[name];
@@ -14,8 +20,10 @@
     const option = [...select.options].find(o => o.value === value || o.text === value);
     if (option) select.value = option.value;
   };
-  preselect('category', params.get('category'));
-  preselect('enquiry', params.get('enquiry'));
+  preselect('category', chosen('category'));
+  preselect('enquiry', chosen('enquiry'));
+  const items = (chosen('items') || '').slice(0, 160), message = form.elements.message;
+  if (items && message && !message.value) message.value = `I would like a quote for: ${items}.\n`;
 
   form.querySelectorAll('[required]').forEach(field =>
     field.addEventListener('input', () => field.removeAttribute('aria-invalid')));
