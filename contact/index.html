@@ -67,7 +67,7 @@
           </div>
         </div>
 
-        <form class="contact-form" id="contact-form" data-email="info@airaafleathers.com" action="mailto:info@airaafleathers.com" method="post" enctype="text/plain" novalidate>
+        <form class="contact-form" id="contact-form" data-email="info@airaafleathers.com" data-endpoint="__LEADS_ENDPOINT__" action="mailto:info@airaafleathers.com" method="post" enctype="text/plain" novalidate>
           <div class="form-head">
             <h2>Send an Enquiry</h2>
             <p>Fields marked <span class="req" aria-hidden="true">*</span> are required.</p>
@@ -104,8 +104,9 @@
               </select></div>
             <div class="field field-full"><label for="f-message">Your project <span class="req" aria-hidden="true">*</span></label><textarea id="f-message" name="message" rows="4" placeholder="Products, quantities, materials, branding, timing or anything else that helps us understand your idea." required></textarea></div>
           </div>
+          <div hidden><label for="f-check">Leave this empty</label><input id="f-check" name="extra_check" type="text" tabindex="-1" autocomplete="off" /></div>
           <div class="form-foot">
-            <p class="form-note">Sending opens your email app with your enquiry ready to go.</p>
+            <p class="form-note">Your enquiry goes straight to the AIRAAF team.</p>
             <button type="submit" class="btn btn-dark">Send Message <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg></button>
           </div>
           <p class="form-status" role="status" hidden></p>
@@ -151,6 +152,6 @@
   </footer>
 
   <script src="../js/main.js?v=11" defer></script>
-  <script src="../js/contact.js?v=4" defer></script>
+  <script src="../js/contact.js?v=5" defer></script>
 </body>
 </html>

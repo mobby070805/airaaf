@@ -1,7 +1,7 @@
 /* Contact form: pre-selects the category / enquiry type of the button that was
-   clicked (main.js keeps it in sessionStorage) and, on submit, opens the
-   visitor's email app with the enquiry written out. No data leaves the
-   browser until the visitor sends that email themselves. */
+   clicked (main.js keeps it in sessionStorage) and, on submit, sends the
+   enquiry to the AIRAAF leads sheet and inbox (docs/leads). If that can't be
+   confirmed, the visitor keeps what they typed and gets a ready-written email. */
 (() => {
   const form = document.getElementById('contact-form');
   if (!form) return;
@@ -28,15 +28,27 @@
   form.querySelectorAll('[required]').forEach(field =>
     field.addEventListener('input', () => field.removeAttribute('aria-invalid')));
 
-  form.addEventListener('submit', event => {
+  const say = (message, isError) => {
+    status.hidden = false;
+    status.classList.toggle('is-error', isError);
+    status.textContent = message;
+  };
+  const cameFrom = () => {
+    try {
+      const from = new URL(document.referrer);
+      if (from.origin === location.origin) return from.pathname;
+    } catch { /* opened directly */ }
+    return location.pathname;
+  };
+
+  form.addEventListener('submit', async event => {
     event.preventDefault();
+    if (form.getAttribute('aria-busy') === 'true') return;
     const invalid = [...form.querySelectorAll('[required]')].filter(f => !f.checkValidity());
     form.querySelectorAll('[aria-invalid]').forEach(f => f.removeAttribute('aria-invalid'));
     if (invalid.length) {
       invalid.forEach(f => f.setAttribute('aria-invalid', 'true'));
-      status.hidden = false;
-      status.classList.add('is-error');
-      status.textContent = 'Please fill in your name, a valid email address and a few words about your project.';
+      say('Please fill in your name, a valid email address and a few words about your project.', true);
       invalid[0].focus();
       return;
     }
@@ -50,9 +62,41 @@
       .filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`);
     const body = `${rows.join('\n')}\n\n${text('message')}\n`;
     const subject = `Project enquiry${text('category') ? ' | ' + text('category') : ''} | ${text('name')}`;
-    location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    status.hidden = false;
-    status.classList.remove('is-error');
-    status.innerHTML = `Your email app should now open with your enquiry ready to send. If it doesn&rsquo;t, email us at <a href="mailto:${form.dataset.email}">${form.dataset.email}</a>.`;
+    const mailto = `mailto:${form.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    const button = form.querySelector('[type="submit"]');
+    form.setAttribute('aria-busy', 'true');
+    button.disabled = true;
+    say('Sending your enquiry…', false);
+    let sent = false;
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(), 25000);
+    try {
+      // A plain-text body keeps this a simple request, which Apps Script needs.
+      const response = await fetch(form.dataset.endpoint, {
+        method: 'POST',
+        signal: abort.signal,
+        body: JSON.stringify({
+          name: text('name'), company: text('company'), email: text('email'), phone: text('phone'),
+          category: text('category'), enquiry: text('enquiry'), message: text('message'),
+          extra: form.elements.extra_check.value, page: cameFrom(),
+        }),
+      });
+      sent = response.ok && (await response.json()).ok === true;
+    } catch { /* offline, timed out or blocked: the email link below takes over */ }
+    clearTimeout(timer);
+    form.removeAttribute('aria-busy');
+    button.disabled = false;
+
+    if (sent) {
+      form.reset();
+      say('Thank you. Your enquiry has been sent to the AIRAAF team.', false);
+      return;
+    }
+    say('We couldn’t confirm that your enquiry was sent. Your details are still here. Please ', true);
+    const link = document.createElement('a');
+    link.href = mailto;
+    link.textContent = 'send it by email instead';
+    status.append(link, `, or write to ${form.dataset.email}.`);
   });
 })();
