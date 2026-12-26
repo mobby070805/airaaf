@@ -97,6 +97,7 @@
     const link = document.createElement('a');
     link.href = mailto;
     link.textContent = 'send it by email instead';
+    link.style.textDecoration = 'underline';
     status.append(link, `, or write to ${form.dataset.email}.`);
   });
 })();
