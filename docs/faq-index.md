@@ -49,3 +49,51 @@ Every FAQ question on the site, by page. Check new questions against this list: 
 - Can AIRAAF supply one office first and more later?
 - Will AIRAAF help us choose if we only have a budget?
 - Does AIRAAF make leather goods for the rest of the working day?
+
+## /categories/leather-travel-goods (25 Dec 2026)
+- Which custom leather travel accessories do you make?
+- Can you put our logo on a leather passport holder?
+- What fits inside the passport holder?
+- Do you supply leather travel goods wholesale?
+- Can we order leather passport holders in bulk for an event?
+- Can a luggage tag and passport holder come as a matching set?
+- Has AIRAAF got a minimum order for travel goods?
+- Can AIRAAF deliver travel accessories to another country?
+- Can AIRAAF copy the size of a travel wallet we already sell?
+- Who at AIRAAF answers travel goods enquiries?
+
+## /categories/leather-pouches-cases (25 Dec 2026)
+- Which leather pouches and cases can we order?
+- Can you make a leather pouch with our logo?
+- Can you make a case to fit our own product?
+- What lining can a toiletry bag have?
+- Which phone models can you make leather cases for?
+- Do you make other leather tech accessories?
+- How does AIRAAF set the minimum for pouches?
+- Can AIRAAF match a pouch to our packaging or brand colours?
+- Can AIRAAF develop a pouch that only our brand sells?
+- What does AIRAAF check on a zipped pouch?
+
+## /categories/leather-accessories (25 Dec 2026)
+- Which custom leather accessories does your workshop make?
+- Can we order leather keychains and belts with our logo?
+- Do you make private label leather belts?
+- Which belt sizes can we order?
+- Can you make watch straps for a certain watch?
+- Do you sell leather accessories wholesale?
+- What quantity does AIRAAF need for small accessories?
+- Can AIRAAF use leather from our bag order for keyrings?
+- Will AIRAAF show us the buckle before production?
+- Can AIRAAF pack accessories as small gifts?
+
+## /categories/leather-bags/laptop-bags (26 Dec 2026)
+- Which part of a leather laptop bag is best for a logo?
+- Will a 16-inch laptop fit in a leather laptop bag?
+- Can custom leather laptop bags have a padded section?
+- Our team uses two laptop sizes. Do we need two bags?
+- Is a branded laptop bag a good corporate gift?
+- Can a laptop bag have a strap that slides over a suitcase handle?
+- Are AIRAAF laptop bags made in its own workshop?
+- Can businesses in the UK and UAE order laptop bags from AIRAAF?
+- How many laptop bags can we start with at AIRAAF?
+- Can AIRAAF use our current laptop bag as a starting point?

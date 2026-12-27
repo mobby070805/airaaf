@@ -41,11 +41,17 @@
     const shapes = JSON.parse(key.dataset.key), svg = key.querySelector('svg'), texts = svg.querySelectorAll('text'), input = key.querySelector('input');
     const room = { Drop: 98, Tag: 72, Round: 146 };
     let shape = 'Drop';
+    const link = key.closest('section').querySelector('.section-cta a.btn');
+    const carry = () => {
+      const [leather, thread] = [...key.querySelectorAll('.cy-sw b')].map(b => b.textContent.toLowerCase()), name = input.value.trim();
+      link.dataset.items = `Keychain, ${shape.toLowerCase()} shape, ${leather} leather, ${thread} thread${name ? `, name: ${name}` : ''}`;
+    };
     const write = () => {
       const name = (input.value.trim() || 'Your Name').toUpperCase();
       texts.forEach(t => { t.textContent = name; t.style.fontSize = '20px'; });
       const size = Math.min(26, 20 * room[shape] / texts[0].getComputedTextLength());
       texts.forEach(t => { t.style.fontSize = size + 'px'; });
+      carry();
     };
     input.addEventListener('input', write);
     write();
@@ -64,6 +70,7 @@
           svg.querySelectorAll('[data-body]').forEach(p => p.setAttribute('d', body));
           svg.querySelector('[data-stitch]').setAttribute('d', stitch);
         }
+        carry();
       }));
     });
   }

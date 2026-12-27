@@ -33,3 +33,31 @@ Similar sections get a different layout on each page. Pick an unused layout for 
 | /categories/leather-office-goods | Range | large linked rows (cp-ledger big) |
 | /categories/leather-office-goods | Uses | tabs that switch a large photo (cx-scenes) |
 | /categories/leather-office-goods | FAQ | two equal columns of cards (cp-faq) |
+| /categories/leather-travel-goods | Hero | dark, boarding pass (cy-pass) |
+| /categories/leather-travel-goods | Why | arched photo with reasons on both sides (cy-flank) |
+| /categories/leather-travel-goods | How it works | dark departure-board rows (cy-board) |
+| /categories/leather-travel-goods | Range | tickets with a stub (cy-tickets) |
+| /categories/leather-travel-goods | Set | tick the pieces for a set (cy-set) |
+| /categories/leather-travel-goods | FAQ | two equal columns of cards (cp-faq) |
+| /categories/leather-pouches-cases | Hero | light, zip photo and overlapping set, zip line below (cy-hero-pouch) |
+| /categories/leather-pouches-cases | Why | slider that opens a case (cy-slide) |
+| /categories/leather-pouches-cases | How it works | dark, steps above and below a zip (cy-teeth) |
+| /categories/leather-pouches-cases | Range | choose by contents, 4 cards (cy-fits) |
+| /categories/leather-pouches-cases | Tech | wide photo with overlapping panel (cy-tech) |
+| /categories/leather-pouches-cases | FAQ | two equal columns of cards (cp-faq) |
+| /categories/leather-accessories | Hero | dark, diagonal belt photo (cy-hero-acc) |
+| /categories/leather-accessories | Why | reasons on a belt strap (cy-strap) |
+| /categories/leather-accessories | How it works | dark, round photo and ruled steps (cy-worn) |
+| /categories/leather-accessories | Range | round photos hanging from rings (cy-hang) |
+| /categories/leather-accessories | Design | design a keyring (cy-key) |
+| /categories/leather-accessories | Belts | three tall photos (cy-belts) |
+| /categories/leather-accessories | FAQ | two equal columns of cards (cp-faq) |
+| /categories/leather-bags/laptop-bags | Hero | light, open bag photo with numbered contents and a packing list (lb-hero) |
+| /categories/leather-bags/laptop-bags | Why | folders standing in a leather pocket (lb-files) |
+| /categories/leather-bags/laptop-bags | How it works | dark, steps going down like stairs (lb-stairs) |
+| /categories/leather-bags/laptop-bags | Styles | five arched photos on a shelf (lb-shelf) |
+| /categories/leather-bags/laptop-bags | Planner | bag drawing: style, laptop, pockets (lb-plan) |
+| /categories/leather-bags/laptop-bags | Logo | dark, three tall photos beside the text (lb-logo) |
+| /categories/leather-bags/laptop-bags | Size | laptop measuring drawing and three steps (lb-size) |
+| /categories/leather-bags/laptop-bags | Who orders | wide photo with an overlapping panel of four (lb-who) |
+| /categories/leather-bags/laptop-bags | FAQ | two equal columns of cards (cp-faq) |
