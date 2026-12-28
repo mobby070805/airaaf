@@ -1,13 +1,10 @@
 /* =========================================================
    AIRAAF: Phase 1 behaviour (no animation library).
-   Mobile menu, sticky-nav state, current-section link, footer year.
+   Mobile menu, sticky-nav state, scroll buttons, footer year.
    ========================================================= */
 (() => {
   const header = document.querySelector('.site-header');
   const toggle = document.querySelector('.nav-toggle');
-  // Only links to sections of this page take part in the scroll highlight;
-  // links to other pages keep the aria-current set in their HTML.
-  const links = [...document.querySelectorAll('.main-nav a:not(.btn)')].filter(a => a.getAttribute('href').startsWith('#'));
 
   document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -18,6 +15,16 @@
     if (!link || !link.href) return;
     const { category, enquiry, items } = link.dataset;
     try { sessionStorage.setItem('airaaf-enquiry', JSON.stringify({ category, enquiry, items })); } catch { /* storage blocked: the form opens empty */ }
+  });
+
+  // Buttons that move to a section of the same page. They are not links, so the address stays clean
+  document.addEventListener('click', e => {
+    const button = e.target.closest('[data-scroll]');
+    const target = button && document.getElementById(button.dataset.scroll);
+    if (!target) return;
+    target.scrollIntoView();
+    target.setAttribute('tabindex', '-1');
+    target.focus({ preventScroll: true });
   });
 
   // Hairline + soft shadow once the page scrolls
@@ -62,17 +69,4 @@
       track.scrollTo({ left: next === undefined || track.scrollLeft >= max - 4 ? 0 : Math.min(next, max), behavior: 'smooth' });
     }, STEP_MS);
   });
-
-  // Underline the nav link whose section is under the top third of the screen
-  if (!links.length) return;
-  const targets = links.map(a => document.querySelector(a.getAttribute('href')));
-  let ticking = false;
-  const spy = () => {
-    ticking = false;
-    const line = innerHeight * 0.35;
-    const current = targets.findIndex(t => t && t.getBoundingClientRect().top <= line && t.getBoundingClientRect().bottom > line);
-    links.forEach((a, i) => i === current ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  };
-  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(spy); } }, { passive: true });
-  spy();
 })();
