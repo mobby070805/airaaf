@@ -1,0 +1,106 @@
+/* Belts page. Loaded after style.css, category.css and product.css. */
+.be-hero { padding: clamp(24px, 3vw, 54px) 0 0; background: linear-gradient(105deg, #FBF3EA 34%, #EFD4B2); }
+.be-hero h1 { color: #241914; } .be-hero h1 em { color: #8A4320; } .be-hero .lead { color: #4A3A31; }
+.be-hero-grid { display: grid; grid-template-columns: .92fr 1.08fr; gap: clamp(26px, 4vw, 76px); align-items: center; }
+.be-hero figure { margin: 0; overflow: hidden; border-radius: clamp(90px, 14vw, 240px) 0 0 clamp(18px, 2vw, 32px); margin-right: calc(var(--pad) * -1); }
+.be-hero img { display: block; width: 100%; height: auto; aspect-ratio: 1.6; object-fit: cover; }
+.be-tape { display: flex; align-items: flex-end; margin-top: clamp(24px, 3vw, 52px); height: 62px; padding-inline: var(--pad); background: repeating-linear-gradient(90deg, rgba(36, 25, 20, .7) 0 1.5px, transparent 1.5px 14px) 0 0 / 100% 14px repeat-x, repeating-linear-gradient(90deg, rgba(36, 25, 20, .8) 0 2px, transparent 2px 70px) 0 0 / 100% 26px repeat-x, #F2C95F; color: #241914; overflow: hidden; }
+.be-tape :is(i, b) { flex: none; width: 140px; padding-bottom: 10px; font: 600 1.05rem/1 var(--sans); }
+.be-tape b { width: 70px; font-size: .8rem; letter-spacing: .1em; }
+
+/* Why: four corners round the buckle */
+.be-quad { position: relative; }
+.be-quad figure { position: absolute; z-index: 1; top: 50%; left: 50%; width: clamp(230px, 25vw, 400px); aspect-ratio: 1; transform: translate(-50%, -50%); overflow: hidden; border-radius: 50%; border: 12px solid #FBF3EA; }
+.be-quad ul { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(12px, 1.4vw, 22px); }
+.be-quad li { display: flex; flex-direction: column; justify-content: center; min-height: clamp(180px, 16vw, 260px); padding: clamp(20px, 2.4vw, 44px); border-radius: clamp(16px, 1.8vw, 28px); background: #F1DCC2; }
+.be-quad li:is(:nth-child(1), :nth-child(4)) { background: #FFFDFA; }
+.be-quad li:nth-child(odd) { padding-right: clamp(150px, 15vw, 240px); }
+.be-quad li:nth-child(even) { padding-left: clamp(150px, 15vw, 240px); }
+.be-quad p { margin: 6px 0 0; line-height: 1.55; }
+
+/* How: a ruler down the middle */
+.be-ruler { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(26px, 5vw, 100px); align-items: center; }
+.be-ruler .lead { margin-top: 16px; }
+.be-ruler ol { padding-left: clamp(58px, 6vw, 96px); background: repeating-linear-gradient(rgba(36, 25, 20, .75) 0 1.5px, transparent 1.5px 12px) 0 0 / 16px 100% no-repeat, linear-gradient(#F2C95F, #F2C95F) 0 0 / clamp(36px, 3.6vw, 56px) 100% no-repeat; }
+.be-ruler li { position: relative; padding: clamp(14px, 1.7vw, 28px) 0; border-bottom: 1px solid rgba(210, 176, 140, .28); }
+.be-ruler li:last-child { border: 0; }
+.be-ruler li > span { position: absolute; top: clamp(14px, 1.7vw, 28px); left: calc(clamp(58px, 6vw, 96px) * -1 + 19px); font: 700 1.1rem/1.3 var(--sans); color: #241914; }
+.be-ruler li p { margin: 5px 0 0; line-height: 1.5; }
+
+/* Tool */
+.px-plan.be-fit { grid-template-columns: minmax(0, 1fr); }
+.be-fit .px-plan-pic { padding: clamp(18px, 2.4vw, 40px) clamp(14px, 3vw, 56px); }
+.be-fit .px-plan-pic svg { width: min(100%, 1080px); filter: none; }
+.be-fit .px-plan-form { grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: start; }
+.be-fit .px-opt { grid-column: span 4; }
+.be-fit .px-opt:nth-of-type(n + 4) { grid-column: span 6; }
+.be-fit .px-sum { grid-column: 1 / -1; width: 100%; }
+.be-fit .px-plan-form .btn { grid-column: 1 / -1; }
+.be-fit .px-small { grid-column: 1 / -1; }
+.be-in label { display: block; margin-bottom: 8px; font-weight: 600; color: #241914; }
+.be-in input { width: 7em; min-height: 44px; padding: 0 14px; border: 1px solid rgba(138, 67, 32, .5); border-radius: 12px; background: #FFF; color: #241914; font: 500 1.05rem/1 var(--sans); }
+.be-in input:focus-visible { outline: 3px solid #8A4320; outline-offset: 2px; }
+.be-in input[aria-invalid="true"] { border-color: #B3261E; }
+.cp-sec .be-len { margin: 6px 0 0; font: 600 clamp(1.3rem, 2.2vw, 2.1rem)/1.2 var(--serif); color: #241914; text-align: center; }
+.be-fit .st { fill: none; stroke: #F3CF9B; stroke-width: 2; stroke-dasharray: 8 6; }
+.be-fit :is(.strap, .loop, .buckle) { transform-box: view-box; transform-origin: 0 120px; transition: transform .4s var(--ease); }
+.be-fit[data-width="dress"] :is(.strap, .loop, .buckle) { transform: scaleY(.76); }
+.be-fit .holes circle { fill: #2B0F04; } .be-fit .holes .used { fill: none; stroke: #FFF; stroke-width: 3; }
+.be-fit .buckle > * { fill: none; stroke: var(--m, #B9BBBD); stroke-width: 13; stroke-linecap: round; } .be-fit .buckle path { stroke-width: 9; }
+.be-fit[data-metal="brass"] { --m: #C79A45; } .be-fit[data-metal="black"] { --m: #26211F; }
+.be-fit[data-buckle="square"] .b-ro, .be-fit[data-buckle="round"] .b-sq { display: none; }
+.be-fit .lg text { font: 700 17px/1 var(--sans); letter-spacing: .02em; fill: #FFE3C2; stroke: none; } .be-fit .lg .l-strap { font-size: 28px; letter-spacing: .06em; }
+.be-fit:not(.has-loop) .l-loop, .be-fit:not(.has-strap) .l-strap, .be-fit:not(.has-tip) .l-tip { display: none; }
+.be-fit :is(.dim, .arr) { fill: none; stroke: #5B2A12; stroke-width: 3; } .be-fit .lab text { font: 600 19px/1 var(--sans); letter-spacing: 0; fill: #4A2412; }
+.be-fit .lab text[text-anchor="start"] { text-anchor: start; } .be-fit .lab text[text-anchor="end"] { text-anchor: end; }
+
+/* Dress or casual */
+.be-duo { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 6vw, 120px); }
+.be-bar { position: relative; display: block; margin-bottom: 26px; background: url("../assets/images/products/leather-cognac.webp") center / cover; box-shadow: 0 18px 20px -14px rgba(48, 25, 12, .9); }
+.be-bar::after { content: ""; position: absolute; inset: 7px 0; border-block: 2px dashed rgba(255, 220, 170, .7); }
+.be-bar.slim { height: 46px; border-radius: 0 30px 30px 0; margin-left: calc(var(--pad) * -1); margin-block: 14px 40px; }
+.be-bar.wide { height: 74px; border-radius: 40px 0 0 40px; margin-right: calc(var(--pad) * -1); filter: saturate(.7) brightness(.66); }
+.be-duo h3 { font-size: clamp(1.7rem, 2.5vw, 2.7rem); }
+.be-duo li { padding: 12px 0; border-bottom: 1px solid rgba(150, 61, 40, .2); color: #4A3A31; }
+
+/* Logo: zigzag */
+.be-zig { display: grid; gap: clamp(18px, 2vw, 34px); }
+.be-zig li { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 5vw, 96px); align-items: center; }
+.be-zig figure { overflow: hidden; height: clamp(210px, 21vw, 350px); border-radius: clamp(16px, 1.8vw, 28px); }
+.be-zig li:nth-child(even) figure { order: 1; }
+.be-zig li:nth-child(even) > div { text-align: right; }
+.be-zig h3 { font-size: clamp(1.6rem, 2.5vw, 2.7rem); }
+.be-zig p { max-width: 30em; margin: 10px 0 0; line-height: 1.6; }
+.be-zig li:nth-child(even) p { margin-left: auto; }
+
+/* Wholesale */
+.be-run { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(26px, 5vw, 96px); align-items: center; }
+.be-run .lead { margin-top: 16px; }
+.be-sizes { display: grid; gap: 12px; }
+.be-sizes li { display: flex; align-items: center; min-height: 50px; padding: 0 30px 0 22px; border-radius: 6px 28px 28px 6px; background: radial-gradient(circle at calc(100% - 34px) 50%, #2B0F04 4px, transparent 5px), radial-gradient(circle at calc(100% - 56px) 50%, #2B0F04 4px, transparent 5px), radial-gradient(circle at calc(100% - 78px) 50%, #2B0F04 4px, transparent 5px), linear-gradient(rgba(50, 16, 2, .34), rgba(50, 16, 2, .34)), url("../assets/images/products/leather-cognac.webp") center / cover; color: #FFF6EC; font-weight: 600; }
+.be-sizes li:nth-child(1) { width: 64%; } .be-sizes li:nth-child(2) { width: 73%; } .be-sizes li:nth-child(3) { width: 82%; } .be-sizes li:nth-child(4) { width: 91%; }
+.be-buy { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 3vw, 56px); margin-top: clamp(26px, 3vw, 52px); }
+.be-buy li { padding-top: 16px; border-top: 3px solid #8A4320; }
+.be-buy p { margin: 6px 0 0; line-height: 1.55; }
+
+@media (max-width: 900px) {
+  .be-hero-grid, .be-ruler, .be-run { grid-template-columns: minmax(0, 1fr); }
+  .be-hero figure { border-radius: 120px 0 0 18px; }
+  .be-fit .px-plan-form > .px-opt, .be-fit .px-opt:nth-of-type(n + 4) { grid-column: 1 / -1; }
+}
+@media (max-width: 700px) {
+  .be-tape { margin-top: 24px; height: 52px; }
+  .be-quad figure { position: static; width: 190px; margin: 0 auto 16px; transform: none; border: 0; }
+  .be-quad li, .be-quad li:nth-child(odd), .be-quad li:nth-child(even) { min-height: 0; padding: 18px 16px; justify-content: flex-start; }
+  .be-quad p { font-size: .92rem; }
+  .be-duo { gap: 14px; }
+  .be-duo h3 { font-size: 1.35rem; }
+  .be-duo li { font-size: .92rem; }
+  .be-zig li { grid-template-columns: 42% 1fr; gap: 16px; }
+  .be-zig figure { height: 170px; }
+  .be-zig h3 { font-size: 1.25rem; }
+  .be-zig p { font-size: .92rem; line-height: 1.5; }
+  .be-buy { grid-template-columns: 1fr; gap: 14px; }
+  .be-fit .lab text { font-size: 30px; }
+}
+@media (prefers-reduced-motion: reduce) { .be-fit :is(.strap, .loop, .buckle) { transition: none; } }

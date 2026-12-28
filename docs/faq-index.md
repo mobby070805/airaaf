@@ -50,6 +50,18 @@ Every FAQ question on the site, by page. Check new questions against this list: 
 - Will AIRAAF help us choose if we only have a budget?
 - Does AIRAAF make leather goods for the rest of the working day?
 
+## /categories/leather-office-goods/portfolios (2026-12-29)
+- What is the difference between a leather portfolio and a leather padfolio?
+- Can you make a leather padfolio with our logo for US Letter pads?
+- Where does a logo look best on a portfolio cover?
+- Can the writing pad be replaced when it is full?
+- Will a zipped leather portfolio hold a tablet as well?
+- Is a leather portfolio a good corporate gift for clients?
+- Does AIRAAF make the portfolios or buy them in?
+- Can AIRAAF send portfolios to the UAE and the USA?
+- What does AIRAAF need to price a leather portfolio?
+- How many portfolios can we order from AIRAAF at first?
+
 ## /categories/leather-travel-goods (25 Dec 2026)
 - Which custom leather travel accessories do you make?
 - Can you put our logo on a leather passport holder?
@@ -85,6 +97,18 @@ Every FAQ question on the site, by page. Check new questions against this list: 
 - Can AIRAAF use leather from our bag order for keyrings?
 - Will AIRAAF show us the buckle before production?
 - Can AIRAAF pack accessories as small gifts?
+
+## /categories/leather-accessories/belts (2026-12-29)
+- How do I measure a belt for the right size?
+- Is belt size the same as trouser size?
+- What width should a leather belt be?
+- Can we supply our own buckle for private label leather belts?
+- Do you make wholesale leather belts for UK shops?
+- Can one belt order include several sizes and colours?
+- Which leathers can AIRAAF use for belts?
+- Can AIRAAF match the belts to our shoes or bags?
+- How does AIRAAF check belts before packing?
+- Does AIRAAF put size labels and swing tags on belts?
 
 ## /categories/leather-bags/laptop-bags (26 Dec 2026)
 - Which part of a leather laptop bag is best for a logo?
