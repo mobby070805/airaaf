@@ -26,6 +26,18 @@ Every FAQ question on the site, by page. Check new questions against this list: 
 - How does AIRAAF check a bag before it leaves the workshop?
 - Does AIRAAF work with bag brands outside India?
 
+## /categories/leather-bags/laptop-sleeves (2026-12-30)
+- How tight should a leather laptop sleeve be?
+- Which laptop models can you make a leather sleeve for?
+- Can a laptop sleeve hold the charger as well?
+- Is a zip safe next to the laptop?
+- Do you sell leather laptop sleeves wholesale to US stores?
+- Where do you put the logo on a leather laptop sleeve?
+- Can AIRAAF make sleeves for a team with different laptops?
+- What lining does AIRAAF use inside a laptop sleeve?
+- Can AIRAAF make a sleeve and a work bag that match?
+- How do we approve a sleeve sample from AIRAAF?
+
 ## /categories/leather-wallets (24 Dec 2026)
 - Can we get custom leather wallets with our own logo?
 - Which wallets and small goods can we order?
@@ -37,6 +49,18 @@ Every FAQ question on the site, by page. Check new questions against this list: 
 - Can we visit AIRAAF to see wallet samples?
 - What should we send AIRAAF to get a wallet quote?
 - Can AIRAAF start with its own wallet design and add our brand?
+
+## /categories/leather-office-goods/notebook-covers (2026-12-30)
+- Can the notebook inside a leather cover be changed?
+- Which notebook sizes can a custom leather cover fit?
+- Can you make a leather journal cover with a logo and a name?
+- Does the pen loop fit every pen?
+- Is a leather diary a good corporate gift for the new year?
+- Should we choose a tab closing or an open cover?
+- Does AIRAAF supply the notebook as well as the cover?
+- Can AIRAAF pack a notebook cover with a pen and card case?
+- Will AIRAAF make a sample to fit our own branded notebook?
+- Who owns our cover design if AIRAAF makes it?
 
 ## /categories/leather-office-goods (24 Dec 2026)
 - Which leather office accessories can carry our logo?

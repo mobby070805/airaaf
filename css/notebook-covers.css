@@ -1,0 +1,106 @@
+/* Notebook Covers page. Loaded after style.css, category.css and product.css. */
+/* Hero: an open book */
+.nb-hero { padding: clamp(18px, 2.4vw, 44px) 0 clamp(30px, 3.6vw, 64px); background: linear-gradient(160deg, #C99567, #8F5530); }
+.nb-book { position: relative; display: grid; grid-template-columns: 1fr 1fr; border-radius: 12px; background: linear-gradient(90deg, transparent 47%, rgba(70, 36, 14, .3) 50%, transparent 53%), #FFFBF1; box-shadow: 6px 6px 0 -1px #F3E7D2, 12px 12px 0 -2px #E8D7BC, -6px 6px 0 -1px #F3E7D2, 0 40px 60px -24px rgba(40, 16, 4, .8); }
+.nb-book .cx-copy { padding: clamp(26px, 4vw, 76px) clamp(24px, 4.4vw, 80px) clamp(30px, 4.4vw, 84px) clamp(24px, 4vw, 76px); }
+.nb-hero h1 { color: #241914; } .nb-hero h1 em { color: #8A4320; } .nb-hero .lead { color: #4A3A31; }
+.nb-hero h1 { font-size: clamp(2.4rem, 4.3vw, 5rem); }
+.nb-book figure { display: grid; align-content: center; justify-items: center; margin: 0; padding: clamp(20px, 3vw, 50px); background: repeating-linear-gradient(transparent 0 33px, rgba(80, 110, 140, .2) 33px 34px); }
+.nb-book figure span { position: relative; width: min(74%, 440px); padding: 12px 12px 0; background: #FFF; box-shadow: 0 18px 34px -16px rgba(48, 25, 12, .75); transform: rotate(2.4deg); }
+.nb-book figure span::before { content: ""; position: absolute; z-index: 1; top: -16px; left: 50%; width: 118px; height: 34px; transform: translateX(-50%) rotate(-3deg); background: rgba(226, 190, 140, .82); }
+.nb-book img { display: block; width: 100%; height: auto; aspect-ratio: .92; object-fit: cover; object-position: 50% 62%; }
+.nb-book figcaption { margin-top: 26px; padding: 2px 10px; background: #FFFBF1; font: italic 600 1.25rem/1.3 var(--serif); color: #6B3517; }
+
+/* Why: bookmark ribbons */
+.cp-sec:has(.nb-marks) { padding-top: 0; }
+.nb-marks { display: grid; grid-template-columns: .8fr 1.6fr; gap: clamp(26px, 4vw, 76px); }
+.nb-marks header { padding-top: clamp(56px, 6.4vw, 120px); }
+.nb-marks ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(10px, 1.2vw, 20px); align-items: start; }
+.nb-marks li { padding: clamp(40px, 5vw, 92px) clamp(12px, 1.3vw, 24px) clamp(56px, 5vw, 84px); background: var(--r); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 34px), 0 100%); min-height: calc(clamp(250px, 23vw, 350px) + var(--x, 0px)); }
+.nb-marks li:nth-child(1) { --r: #8A4320; --x: 50px; } .nb-marks li:nth-child(2) { --r: #C98F52; --x: 0px; } .nb-marks li:nth-child(3) { --r: #4B2A1B; --x: 92px; } .nb-marks li:nth-child(4) { --r: #E2BD8E; --x: 26px; }
+.nb-marks li:nth-child(odd) :is(h3, p) { color: #FFF6EA; }
+.nb-marks li:nth-child(even) p { color: #2E1D13; }
+.nb-marks p { margin: 8px 0 0; line-height: 1.5; }
+
+/* How: overlapping pages */
+.nb-pages { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: clamp(28px, 3vw, 54px); padding-bottom: 12px; }
+.nb-pages li { position: relative; min-height: clamp(230px, 20vw, 310px); padding: clamp(20px, 2vw, 36px); border-radius: 4px 14px 14px 4px; background: linear-gradient(90deg, rgba(120, 80, 40, .22), transparent 9%), repeating-linear-gradient(transparent 0 31px, rgba(80, 110, 140, .16) 31px 32px), #FFFBF1; box-shadow: -14px 12px 26px -14px rgba(0, 0, 0, .8); transform: rotate(var(--a)); transform-origin: 0 100%; }
+.nb-pages li + li { margin-left: -14px; }
+.nb-pages li:nth-child(1) { --a: -1.6deg; } .nb-pages li:nth-child(2) { --a: .8deg; } .nb-pages li:nth-child(3) { --a: -.7deg; } .nb-pages li:nth-child(4) { --a: 1.5deg; }
+.nb-pages span { font: italic 600 1.15rem/1 var(--serif); color: #8A4320; }
+.cp-dark .nb-pages h3 { margin-top: 16px; color: #241914; } .cp-dark .nb-pages p { margin: 8px 0 0; color: #4A3A31; line-height: 1.55; }
+
+/* Refill */
+.nb-refill { counter-reset: r; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3.4vw, 64px); }
+.nb-refill svg { display: block; width: 100%; height: auto; margin-bottom: 16px; }
+.nb-refill p { margin: 5px 0 0; line-height: 1.5; }
+.nb-refill li { counter-increment: r; }
+.nb-refill h3::before { content: counter(r) ". "; color: #8A4320; }
+.nb-refill .bk { fill: #A65A2E; } .nb-refill .sp { fill: #7F3E1B; } .nb-refill .sl { fill: #8A4320; stroke: #5E2A10; stroke-width: 1.4; }
+.nb-refill .st { fill: none; stroke: #F3CF9B; stroke-width: 1.6; stroke-dasharray: 5 4; } .nb-refill .pg { fill: #FFFDF6; stroke: #D8C8AC; } .nb-refill .rule { fill: none; stroke: #A9B7C2; stroke-width: 1.4; }
+.nb-refill .mv { transform: translateY(-20px); } .nb-refill .go { fill: none; stroke: #8A4320; stroke-width: 3; stroke-linecap: round; transform: translateY(16px); }
+
+/* Tool */
+.nb-make .px-plan-pic { min-height: 420px; }
+.nb-cover { --lv: none; position: relative; width: min(72%, 330px); aspect-ratio: .72; container-type: inline-size; border-radius: 8px 20px 20px 8px; background: linear-gradient(90deg, rgba(20, 6, 0, .5) 0, rgba(255, 215, 170, .16) 5%, rgba(20, 6, 0, .34) 9%, transparent 13%), linear-gradient(135deg, rgba(255, 225, 190, .24), transparent 45%, rgba(20, 6, 0, .26)), var(--wash, linear-gradient(transparent, transparent)), url("../assets/images/products/leather-cognac.webp") center / cover; box-shadow: 9px 8px 0 -3px #F5EBD8, 12px 11px 0 -3px #DCC9A8, 0 46px 46px -24px rgba(60, 28, 10, .7); }
+.nb-make[data-leather="tan"] { --wash: linear-gradient(rgba(214, 160, 104, .5), rgba(214, 160, 104, .5)); }
+.nb-make[data-leather="brown"] { --wash: linear-gradient(rgba(40, 20, 12, .56), rgba(40, 20, 12, .56)); }
+.nb-make[data-leather="black"] { --wash: linear-gradient(rgba(18, 16, 16, .86), rgba(18, 16, 16, .86)); }
+.nb-cover::before { content: ""; position: absolute; inset: 11px 11px 11px 13%; border: 2px dashed rgba(255, 224, 180, .6); border-radius: 5px 12px 12px 5px; }
+.nb-cover b { position: absolute; right: 11%; bottom: 8%; max-width: 72%; font: 600 7.6cqw/1.15 var(--sans); text-align: right; overflow-wrap: anywhere; color: #4A1906; text-shadow: 0 1px 0 rgba(255, 220, 180, .6), 0 -1px 1px rgba(20, 4, 0, .55); }
+.nb-make:is([data-leather="brown"], [data-leather="black"]) b { color: #E3C299; text-shadow: 0 -1px 1px #000; }
+.nb-make[data-place="centre"] b { right: 6%; left: 14%; bottom: 60%; max-width: none; padding-inline: 8%; text-align: center; font-size: 9cqw; }
+.nb-cover .tab { position: absolute; top: 46%; right: -5%; width: 25%; height: 13%; border-radius: 40px 8px 8px 40px; outline: 2px dashed rgba(255, 224, 180, .6); outline-offset: -7px; background: var(--wash), url("../assets/images/products/leather-cognac.webp"); box-shadow: -3px 5px 10px -3px rgba(20, 6, 0, .7); }
+.nb-cover .pen { position: absolute; top: 10%; right: -11%; width: 5%; height: 66%; border-radius: 40px; background: linear-gradient(transparent 40%, #7C3A1A 40% 55%, transparent 55%), linear-gradient(90deg, #222, #77706A 40%, #1a1a1a); }
+.nb-make:not([data-shut="tab"]) .tab, .nb-make:not(.has-pen) .pen { display: none; }
+.nb-in { width: min(100%, 380px); }
+.nb-in label { display: block; margin-bottom: 8px; font-weight: 600; color: #241914; }
+.nb-in input { width: 100%; min-height: 50px; padding: 0 16px; border: 1px solid rgba(138, 67, 32, .5); border-radius: 12px; background: #FFF; color: #241914; font: 500 1.05rem/1 var(--sans); }
+.nb-in input:focus-visible { outline: 3px solid #8A4320; outline-offset: 2px; }
+
+/* Measure: the drawing in the middle */
+.nb-measure { display: grid; grid-template-columns: 1fr 1.1fr 1fr; gap: clamp(20px, 3.4vw, 64px); align-items: center; }
+.nb-measure svg { display: block; width: min(100%, 440px); margin: 0 auto; }
+.nb-measure h2 { font-size: clamp(2.1rem, 3.1vw, 3.5rem); }
+.nb-measure .cov { fill: #A65A2E; } .nb-measure .spi { fill: #7F3E1B; } .nb-measure .pgs { fill: #FFFDF6; stroke: #C9B48F; } .nb-measure .lns { fill: none; stroke: #C9B48F; }
+.nb-measure .ar { fill: none; stroke: #5B2A12; stroke-width: 3; } .nb-measure circle { fill: #241914; } .nb-measure text { text-anchor: middle; font: 600 19px/1 var(--sans); fill: #FFF; }
+.nb-measure li { display: grid; grid-template-columns: auto 1fr; gap: 16px; padding: clamp(12px, 1.4vw, 22px) 0; }
+.nb-measure li + li { border-top: 1px solid rgba(150, 61, 40, .2); }
+.nb-measure li > span { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #241914; color: #FFF; font-weight: 600; }
+.nb-measure p { margin: 4px 0 0; line-height: 1.5; }
+
+/* Gift: photo with a note card */
+.nb-gift { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: center; }
+.nb-gift figure { grid-column: 1 / 9; grid-row: 1; overflow: hidden; aspect-ratio: 1.5; border-radius: clamp(18px, 2vw, 32px); }
+.nb-gift img { object-position: 50% 40%; }
+.nb-gift > div { grid-column: 8 / 13; grid-row: 1; z-index: 1; padding: clamp(22px, 2.8vw, 52px); border-radius: 4px; background: #FFFDFA; box-shadow: 0 30px 50px -30px rgba(48, 25, 12, .8); transform: rotate(1deg); }
+.nb-gift h2 { font-size: clamp(2.1rem, 3vw, 3.3rem); }
+.nb-gift p:not(.eyebrow) { margin: 14px 0; line-height: 1.6; }
+.nb-gift li { padding: 11px 0; border-top: 1px dashed rgba(138, 67, 32, .4); color: #4A3A31; }
+
+@media (max-width: 900px) {
+  .nb-book, .nb-marks, .nb-measure { grid-template-columns: minmax(0, 1fr); }
+  .nb-book { background: #FFFBF1; }
+  .nb-book figure { border-top: 2px dashed rgba(138, 67, 32, .35); }
+  .nb-marks header { padding-top: 56px; }
+  .nb-marks ul { border-top: 10px solid #5E2A10; border-radius: 6px 6px 0 0; }
+  .nb-marks ul { gap: 10px; }
+  .nb-gift { display: block; }
+  .nb-gift > div { width: 92%; margin: -40px auto 0; position: relative; }
+}
+@media (max-width: 700px) {
+  .nb-book .cx-copy { padding: 22px 18px; }
+  .nb-book figure { padding: 34px 18px 18px; }
+  .nb-book figure span { width: 62%; }
+  .nb-book figcaption { margin-top: 16px; font-size: 1.1rem; }
+  .nb-marks ul { grid-template-columns: 1fr 1fr; }
+  .nb-marks li { min-height: 0; padding: 22px 14px 52px; }
+  .nb-marks p { font-size: .92rem; }
+  :is(.nb-pages, .nb-refill) { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: calc(var(--pad) * -1); padding: 8px var(--pad) 22px; scroll-padding-inline: var(--pad); scrollbar-width: none; }
+  :is(.nb-pages, .nb-refill)::-webkit-scrollbar { display: none; }
+  :is(.nb-pages, .nb-refill) li { flex: 0 0 76%; min-height: 0; scroll-snap-align: start; }
+  .nb-pages li + li { margin-left: 0; }
+  .nb-make .px-plan-pic { min-height: 350px; }
+  .nb-cover { width: 58%; }
+  .nb-measure svg { width: 76%; }
+}
