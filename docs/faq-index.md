@@ -62,6 +62,18 @@ Every FAQ question on the site, by page. Check new questions against this list: 
 - Can AIRAAF copy the size of a travel wallet we already sell?
 - Who at AIRAAF answers travel goods enquiries?
 
+## /categories/leather-travel-goods/passport-holders (2026-12-31)
+- How many cards can a leather passport holder carry?
+- Will a boarding pass fit in the passport holder?
+- Can you make a personalised passport cover with initials?
+- Does the leather passport holder block RFID?
+- Can border staff read the passport while it is in the cover?
+- Do you supply leather passport holders in bulk to the UAE?
+- Does AIRAAF have its own passport holder design?
+- What logo file should we send AIRAAF?
+- Can AIRAAF deliver passport holders to several offices?
+- Can we add to our passport holder order with AIRAAF later?
+
 ## /categories/leather-pouches-cases (25 Dec 2026)
 - Which leather pouches and cases can we order?
 - Can you make a leather pouch with our logo?
@@ -73,6 +85,18 @@ Every FAQ question on the site, by page. Check new questions against this list: 
 - Can AIRAAF match a pouch to our packaging or brand colours?
 - Can AIRAAF develop a pouch that only our brand sells?
 - What does AIRAAF check on a zipped pouch?
+
+## /categories/leather-pouches-cases/toiletry-bags (2026-12-31)
+- Is a leather toiletry bag waterproof?
+- How do you clean a leather wash bag?
+- What size should a toiletry bag be?
+- Can you put a hotel or brand logo on a leather wash bag?
+- Do you make leather dopp kits wholesale for US brands?
+- Can a toiletry bag have pockets or loops inside?
+- Can AIRAAF make a men’s and a women’s version?
+- Does AIRAAF fill the bags with toiletries?
+- How are AIRAAF toiletry bags packed for shipping?
+- Can AIRAAF work from a photo of a wash bag we like?
 
 ## /categories/leather-accessories (25 Dec 2026)
 - Which custom leather accessories does your workshop make?
