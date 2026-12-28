@@ -33,6 +33,14 @@ Similar sections get a different layout on each page. Pick an unused layout for 
 | /categories/leather-office-goods | Range | large linked rows (cp-ledger big) |
 | /categories/leather-office-goods | Uses | tabs that switch a large photo (cx-scenes) |
 | /categories/leather-office-goods | FAQ | two equal columns of cards (cp-faq) |
+| /categories/leather-office-goods/portfolios | Hero | dark, drawn closed portfolio on real leather with papers behind it (pf-hero) |
+| /categories/leather-office-goods/portfolios | Why | reasons written on a ruled legal pad (pf-pad) |
+| /categories/leather-office-goods/portfolios | How it works | dark, file dividers with stepped index tabs (pf-tabs) |
+| /categories/leather-office-goods/portfolios | Tool | lay out the inside of an open portfolio (pf-lay) |
+| /categories/leather-office-goods/portfolios | Pad size | A4 and US Letter sheets overlaid to scale (pf-sheets) |
+| /categories/leather-office-goods/portfolios | Closing | half and half panel, zip against open edge (pf-half) |
+| /categories/leather-office-goods/portfolios | Uses | agenda rows with a photo (pf-agenda) |
+| /categories/leather-office-goods/portfolios | FAQ | two equal columns of cards (cp-faq) |
 | /categories/leather-travel-goods | Hero | dark, boarding pass (cy-pass) |
 | /categories/leather-travel-goods | Why | arched photo with reasons on both sides (cy-flank) |
 | /categories/leather-travel-goods | How it works | dark departure-board rows (cy-board) |
@@ -52,6 +60,14 @@ Similar sections get a different layout on each page. Pick an unused layout for 
 | /categories/leather-accessories | Design | design a keyring (cy-key) |
 | /categories/leather-accessories | Belts | three tall photos (cy-belts) |
 | /categories/leather-accessories | FAQ | two equal columns of cards (cp-faq) |
+| /categories/leather-accessories/belts | Hero | light, cut-out style belt photo with a tape measure along the bottom (be-hero) |
+| /categories/leather-accessories/belts | Why | four reasons in the corners around a round buckle photo (be-quad) |
+| /categories/leather-accessories/belts | How it works | dark, steps beside a vertical ruler (be-ruler) |
+| /categories/leather-accessories/belts | Tool | measure a belt: length, width, buckle, logo (be-fit) |
+| /categories/leather-accessories/belts | Dress or casual | two belts drawn at different widths with facing lists (be-duo) |
+| /categories/leather-accessories/belts | Logo | dark, zigzag photo and text rows (be-zig) |
+| /categories/leather-accessories/belts | Wholesale | size run drawn as straps of growing length (be-run) |
+| /categories/leather-accessories/belts | FAQ | two equal columns of cards (cp-faq) |
 | /categories/leather-bags/laptop-bags | Hero | light, open bag photo with numbered contents and a packing list (lb-hero) |
 | /categories/leather-bags/laptop-bags | Why | folders standing in a leather pocket (lb-files) |
 | /categories/leather-bags/laptop-bags | How it works | dark, steps going down like stairs (lb-stairs) |
