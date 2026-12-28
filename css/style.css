@@ -66,6 +66,8 @@ address { font-style: normal; }
 .section { padding: var(--section) 0; }
 .skip-link { position: fixed; left: 16px; top: -60px; z-index: 100; background: var(--espresso); color: var(--ivory); padding: 10px 16px; font-size: .85rem; }
 .skip-link:focus { top: 16px; }
+button.skip-link { border: 0; font-family: inherit; cursor: pointer; }
+[tabindex="-1"]:focus { outline: none; }
 
 .eyebrow {
   display: inline-flex; align-items: center; gap: 10px;
@@ -576,7 +578,7 @@ button.btn { font-family: inherit; cursor: pointer; }
 .footer-col { display: flex; flex-direction: column; align-items: flex-start; gap: clamp(10px, 1vw, 16px); }
 .footer-col h3 { font-family: var(--sans); font-size: clamp(.74rem, .85vw, .95rem); font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: #8A4320; margin: 0 0 clamp(4px, .5vw, 10px); }
 .footer-col a, .footer-col > span { color: #2A1E18; font-size: clamp(.92rem, 1vw, 1.12rem); transition: color .25s ease; }
-.footer-col a:hover { color: #8A4320; }
+.footer-col a[href]:hover { color: #8A4320; }
 .footer-col svg { width: clamp(20px, 1.5vw, 28px); height: auto; flex: none; fill: none; stroke: #8A4320; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
 .footer-product-list { display: grid; grid-template-rows: repeat(5, auto); grid-auto-flow: column; gap: clamp(10px, 1vw, 16px) clamp(20px, 2.6vw, 64px); }
 .footer-product-list a, .footer-contact > a:not(.btn), .footer-contact > span { display: inline-flex; align-items: center; gap: clamp(10px, 1.1vw, 22px); white-space: nowrap; }
@@ -589,7 +591,7 @@ button.btn { font-family: inherit; cursor: pointer; }
 .footer-contact > a.footer-address svg { margin-top: 2px; }
 .footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: clamp(28px, 3vw, 52px); padding-top: clamp(16px, 1.5vw, 26px); border-top: 1px solid rgba(138, 67, 32, .3); font-size: clamp(.86rem, .95vw, 1.05rem); color: #2A1E18; }
 .footer-legal { display: flex; gap: clamp(14px, 1.6vw, 28px); margin-right: clamp(0px, 4vw, 80px); }
-.footer-legal a:hover { color: #8A4320; }
+.footer-legal a[href]:hover { color: #8A4320; }
 .socials { display: flex; gap: clamp(10px, 1vw, 18px); margin-top: clamp(18px, 2vw, 34px); }
 .socials a { width: clamp(38px, 2.5vw, 46px); height: clamp(38px, 2.5vw, 46px); border-radius: 50%; border: 1px solid rgba(138, 67, 32, .6); display: grid; place-items: center; color: var(--espresso); transition: background-color .25s ease, color .25s ease, border-color .25s ease; }
 .socials a:hover { background: var(--espresso); color: var(--ivory); border-color: var(--espresso); }
@@ -1294,6 +1296,7 @@ button.btn { font-family: inherit; cursor: pointer; }
 .crumbs a:hover { color: #8A4320; }
 .crumbs [aria-current] { color: #8A4320; font-weight: 500; }
 .text-link { color: #8A4320; text-decoration: underline; text-decoration-color: rgba(138, 67, 32, .4); text-underline-offset: 3px; transition: text-decoration-color .25s ease; }
+button.text-link { padding: 0; border: 0; background: none; font: inherit; cursor: pointer; text-align: left; }
 .text-link:hover { text-decoration-color: #8A4320; }
 
 .section.wl-for { min-height: 0; padding: clamp(56px, 6.4vw, 120px) 0; }
