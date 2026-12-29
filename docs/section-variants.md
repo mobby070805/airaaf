@@ -23,11 +23,27 @@ Similar sections get a different layout on each page. Pick an unused layout for 
 | /categories/leather-bags | Compare | table with bag photos (cp-table, cx-th) |
 | /categories/leather-bags | Logo | dark, type a brand name on the leather (cx-name) |
 | /categories/leather-bags | FAQ | two equal columns of cards (cp-faq) |
+| /categories/leather-bags/laptop-sleeves | Hero | photo filling the left half, text on the right (ls-hero) |
+| /categories/leather-bags/laptop-sleeves | Why | four stacked layers of a sleeve seen from the side (ls-stack) |
+| /categories/leather-bags/laptop-sleeves | How it works | full-width zip photo with steps along the bottom (ls-zip) |
+| /categories/leather-bags/laptop-sleeves | Tool | slide the laptop into the sleeve, choose the opening (ls-slip) |
+| /categories/leather-bags/laptop-sleeves | Inside | photo with three captions joined by lines (ls-in) |
+| /categories/leather-bags/laptop-sleeves | Sleeve or bag | two facing columns with yes lists (ls-pick) |
+| /categories/leather-bags/laptop-sleeves | Order card | filled-in order card on a clipboard (ls-card) |
+| /categories/leather-bags/laptop-sleeves | FAQ | two equal columns of cards (cp-faq) |
 | /categories/leather-wallets | Why | dark, numbered points on an open wallet (cx-spots) |
 | /categories/leather-wallets | How it works | light 4-point timeline (cp-line) |
 | /categories/leather-wallets | Range | 3-photo spread + linked rows (cp-spread, cp-ledger) |
 | /categories/leather-wallets | Buyers | light overlapping photos + list (cp-logo) |
 | /categories/leather-wallets | FAQ | two equal columns of cards (cp-faq) |
+| /categories/leather-office-goods/notebook-covers | Hero | light, open book with a taped photo on the right page (nb-hero) |
+| /categories/leather-office-goods/notebook-covers | Why | four hanging bookmark ribbons (nb-marks) |
+| /categories/leather-office-goods/notebook-covers | How it works | dark, overlapping pages like a turned pad (nb-pages) |
+| /categories/leather-office-goods/notebook-covers | Refill | three-frame drawing of a notebook changed (nb-refill) |
+| /categories/leather-office-goods/notebook-covers | Tool | type a name on the cover, colour and closing (nb-make) |
+| /categories/leather-office-goods/notebook-covers | Measure | notebook drawing with notes around it (nb-measure) |
+| /categories/leather-office-goods/notebook-covers | Gift | wide boxed-set photo with a note card (nb-gift) |
+| /categories/leather-office-goods/notebook-covers | FAQ | two equal columns of cards (cp-faq) |
 | /categories/leather-office-goods | Why | icon tiles, 2 per row on phones (cp-tiles) |
 | /categories/leather-office-goods | How it works | dark 2x2 blocks (cp-blocks) |
 | /categories/leather-office-goods | Range | large linked rows (cp-ledger big) |
