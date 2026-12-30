@@ -63,12 +63,28 @@ Similar sections get a different layout on each page. Pick an unused layout for 
 | /categories/leather-travel-goods | Range | tickets with a stub (cy-tickets) |
 | /categories/leather-travel-goods | Set | tick the pieces for a set (cy-set) |
 | /categories/leather-travel-goods | FAQ | two equal columns of cards (cp-faq) |
+| /categories/leather-travel-goods/passport-holders | Hero | two tilted photos on a dotted flight route (pp-hero) |
+| /categories/leather-travel-goods/passport-holders | Why | four passport stamps (pp-stamps) |
+| /categories/leather-travel-goods/passport-holders | How it works | dark, stops along a curved flight path (pp-route) |
+| /categories/leather-travel-goods/passport-holders | Tool | open holder drawing: pocket side, cards, initials (pp-lay) |
+| /categories/leather-travel-goods/passport-holders | Photos | film strip of four own photos (pp-strip) |
+| /categories/leather-travel-goods/passport-holders | Pockets | boarding-pass length ruler with three fits (pp-fit) |
+| /categories/leather-travel-goods/passport-holders | Bulk | packing list with ticks and a tag (pp-bulk) |
+| /categories/leather-travel-goods/passport-holders | FAQ | two equal columns of cards (cp-faq) |
 | /categories/leather-pouches-cases | Hero | light, zip photo and overlapping set, zip line below (cy-hero-pouch) |
 | /categories/leather-pouches-cases | Why | slider that opens a case (cy-slide) |
 | /categories/leather-pouches-cases | How it works | dark, steps above and below a zip (cy-teeth) |
 | /categories/leather-pouches-cases | Range | choose by contents, 4 cards (cy-fits) |
 | /categories/leather-pouches-cases | Tech | wide photo with overlapping panel (cy-tech) |
 | /categories/leather-pouches-cases | FAQ | two equal columns of cards (cp-faq) |
+| /categories/leather-pouches-cases/toiletry-bags | Hero | bathroom tiles with the product photo in an oval mirror over a shelf (tb-hero) |
+| /categories/leather-pouches-cases/toiletry-bags | Why | chequerboard of written and leather tiles (tb-tiles) |
+| /categories/leather-pouches-cases/toiletry-bags | How it works | dark, four towels on a rail (tb-rail) |
+| /categories/leather-pouches-cases/toiletry-bags | Tool | pack the wash bag and choose the lining (tb-pack) |
+| /categories/leather-pouches-cases/toiletry-bags | Lining | two large overlapping swatches with text below (tb-lining) |
+| /categories/leather-pouches-cases/toiletry-bags | Names | three product names in large type with the country (tb-names) |
+| /categories/leather-pouches-cases/toiletry-bags | Buyers | photo with luggage-label rows (tb-buyers) |
+| /categories/leather-pouches-cases/toiletry-bags | FAQ | two equal columns of cards (cp-faq) |
 | /categories/leather-accessories | Hero | dark, diagonal belt photo (cy-hero-acc) |
 | /categories/leather-accessories | Why | reasons on a belt strap (cy-strap) |
 | /categories/leather-accessories | How it works | dark, round photo and ruled steps (cy-worn) |
