@@ -109,3 +109,19 @@ Similar sections get a different layout on each page. Pick an unused layout for 
 | /categories/leather-bags/laptop-bags | Size | laptop measuring drawing and three steps (lb-size) |
 | /categories/leather-bags/laptop-bags | Who orders | wide photo with an overlapping panel of four (lb-who) |
 | /categories/leather-bags/laptop-bags | FAQ | two equal columns of cards (cp-faq) |
+| /corporate-gifts/executive-gift-sets | Hero | dark, photo as a gift box with a leather ribbon behind it (es-hero) |
+| /corporate-gifts/executive-gift-sets | Why | open greeting card (es-card) |
+| /corporate-gifts/executive-gift-sets | How it works | dark, four box layers, widest at the bottom (es-layers) |
+| /corporate-gifts/executive-gift-sets | Tool | fill the gift box (es-box) |
+| /corporate-gifts/executive-gift-sets | Ideas | one large set and two small ones (es-ideas) |
+| /corporate-gifts/executive-gift-sets | Sizes | dark, three boxes of growing size (es-sizes) |
+| /corporate-gifts/executive-gift-sets | UAE and UK | photo with a ruled list (es-post) |
+| /corporate-gifts/executive-gift-sets | FAQ | two equal columns of cards (cp-faq) |
+| /corporate-gifts/onboarding-kits | Hero | two staff badges on leather lanyards (ok-hero) |
+| /corporate-gifts/onboarding-kits | Why | four paper notes (ok-notes) |
+| /corporate-gifts/onboarding-kits | How it works | dark, calendar row (ok-cal) |
+| /corporate-gifts/onboarding-kits | Tool | set up a desk with a welcome note (ok-desk) |
+| /corporate-gifts/onboarding-kits | What to include | first-day timeline with photos (ok-day) |
+| /corporate-gifts/onboarding-kits | Office or remote | dark, desk panel and a front door (ok-doors) |
+| /corporate-gifts/onboarding-kits | Batches | rows of people (ok-wave) |
+| /corporate-gifts/onboarding-kits | FAQ | two equal columns of cards (cp-faq) |
