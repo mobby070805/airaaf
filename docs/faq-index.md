@@ -169,3 +169,27 @@ Every FAQ question on the site, by page. Check new questions against this list: 
 - Can businesses in the UK and UAE order laptop bags from AIRAAF?
 - How many laptop bags can we start with at AIRAAF?
 - Can AIRAAF use our current laptop bag as a starting point?
+
+## /corporate-gifts/executive-gift-sets (2026-12-31)
+- What goes into a leather executive gift set?
+- Can each executive gift box carry a person’s initials?
+- Do you supply the pen in the gift set?
+- Can the gift box itself have our logo on it?
+- How much should we spend on an executive gift?
+- Can AIRAAF make a leather gift set with a logo in two places?
+- Will the leather match across all the pieces from AIRAAF?
+- Can AIRAAF make different sets for men and women?
+- How many executive gift sets does AIRAAF make at a time?
+- Can AIRAAF pack our own item in the box?
+
+## /corporate-gifts/onboarding-kits (2026-12-31)
+- What should an employee onboarding kit include?
+- How many items should be in a new hire welcome kit?
+- Should we put names on the welcome kits?
+- Are leather onboarding kits a good fit for remote staff?
+- What if some of our staff don’t use leather?
+- Can AIRAAF put our welcome letter inside each kit?
+- Can AIRAAF post onboarding kits to each new starter’s home?
+- Does AIRAAF make onboarding kits for small companies?
+- Can AIRAAF make the same onboarding kit again next year?
+- How early should we ask AIRAAF for onboarding kits?
