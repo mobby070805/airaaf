@@ -1,0 +1,58 @@
+/* Client Gifts page. Loaded after style.css, category.css and product.css. */
+.cl-hero { padding: clamp(48px, 7vw, 132px) 0 clamp(52px, 7.4vw, 140px); background: #1A100A; }
+.cl-bg { position: absolute; z-index: -1; top: 0; right: 0; width: 62%; height: 100%; object-fit: cover; -webkit-mask-image: linear-gradient(90deg, transparent, #000 42%); mask-image: linear-gradient(90deg, transparent, #000 42%); }
+.cl-hero .cx-copy { max-width: min(52%, 820px); } .cl-hero :is(h1, .lead) { color: #FBF3EA; } .cl-hero h1 em { color: #E0B184; } .cl-hero h1 { font-size: clamp(2.4rem, 4.5vw, 5.2rem); text-shadow: 0 2px 24px rgba(26, 16, 10, .7); } .cl-hero h1 :is(span, em) { text-wrap: balance; }
+.cl-hero .crumbs :is(a, ol, [aria-current]) { color: #E7D3BD; } .cl-hero .crumbs li + li::before { color: rgba(231, 211, 189, .6); }
+.cl-hero .btn-line { color: #FBF3EA; border-color: rgba(251, 243, 234, .55); background: rgba(26, 16, 10, .4); } .cl-hero .btn-line:hover { background: #FBF3EA; color: #241914; } .cl-hero .btn-dark { border-color: rgba(226, 194, 158, .35); }
+
+/* Why: a letter */
+.cl-letter { position: relative; width: min(100%, 1040px); margin: 0 auto; padding: clamp(28px, 5vw, 92px) clamp(22px, 6vw, 110px); background: linear-gradient(135deg, #FFFDFA 88%, #EBD9C3 88%); box-shadow: 0 40px 60px -44px rgba(48, 25, 12, .9); }
+.cl-letter .hi { margin: 22px 0 6px; font: italic 600 1.7rem/1.2 var(--serif); color: #241914; } .cl-letter ul { columns: 2; column-gap: clamp(28px, 4vw, 72px); } .cl-letter li { break-inside: avoid; padding: 12px 0; } .cl-letter li p { margin: 5px 0 0; line-height: 1.6; }
+.cl-letter .by { margin: 20px 0 0; font: italic 600 1.5rem/1.2 var(--serif); color: #8A4320; }
+
+/* How: parcel labels */
+.cl-top { margin-bottom: clamp(24px, 3vw, 48px); }
+.cl-labels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.5vw, 26px); }
+.cl-labels li { padding: clamp(16px, 1.6vw, 28px); background: #F6EBD8; border-radius: 6px; }
+.cl-labels li::after { content: ""; display: block; height: 42px; margin-top: 22px; background: repeating-linear-gradient(90deg, #241914 0 2px, transparent 2px 5px, #241914 5px 9px, transparent 9px 11px, #241914 11px 12px, transparent 12px 17px); opacity: .8; }
+.cl-labels small { display: block; padding-bottom: 10px; margin-bottom: 14px; border-bottom: 2px solid #241914; color: #8A4320; font-size: .92rem; font-weight: 600; }
+.cp-dark .cl-labels h3 { color: #241914; } .cp-dark .cl-labels p { margin: 8px 0 0; color: #4A3A31; line-height: 1.5; min-height: 4.5em; }
+
+/* Tool */
+.cl-tool { --leather: #A4532A; } .cl-tool[data-leather="brown"] { --leather: #4B2A1B; } .cl-tool[data-leather="black"] { --leather: #26211F; } .cl-tool[data-leather="wine"] { --leather: #6B2027; }
+.cl-tool .bx { fill: #2F473F; } .cl-tool .bxi { fill: #E9DCC8; } .cl-tool .nt rect { fill: #FFFDFA; stroke: #CDBB9C; } .cl-tool .nt path { stroke: #B9A797; stroke-width: 4; stroke-linecap: round; }
+.cl-tool .nt text { fill: #3A2216; letter-spacing: 0; } .cl-tool .nt .nm { font: italic 600 23px/1 var(--serif); } .cl-tool .nt .th { font: italic 600 22px/1 var(--serif); fill: #8A4320; }
+.cl-tool .lg { fill: rgba(255, 227, 194, .9); font-size: 15px; } .cl-tool .lid { fill: #5A3A22; } .cl-tool:not([data-logo="out"]) .out, .cl-tool:not([data-logo="lid"]) .lid { display: none; }
+.cl-tool:not([data-piece="card"]) .g-card, .cl-tool:not([data-piece="wallet"]) .g-wallet, .cl-tool:not([data-piece="note"]) .g-note, .cl-tool:not([data-piece="pass"]) .g-pass { display: none; }
+.gf-in label { display: block; margin-bottom: 8px; font-weight: 600; color: #241914; }
+.gf-in input { width: 12em; min-height: 48px; padding: 0 16px; border: 1px solid rgba(138, 67, 32, .5); border-radius: 12px; background: #FFF; color: #241914; font: 500 1.05rem/1 var(--sans); }
+.gf-in input:focus-visible { outline: 3px solid #8A4320; outline-offset: 2px; }
+
+/* Who: wide rows, photo side changes */
+.cl-rows li { display: grid; grid-template-columns: clamp(130px, 15vw, 240px) .9fr 1.1fr; gap: clamp(16px, 3vw, 60px); align-items: center; padding: clamp(14px, 1.6vw, 26px) 0; border-top: 1px solid rgba(138, 67, 32, .25); }
+.cl-rows li:nth-child(even) { grid-template-columns: .9fr 1.1fr clamp(130px, 15vw, 240px); } .cl-rows li:nth-child(even) figure { order: 3; }
+.cl-rows figure { overflow: hidden; aspect-ratio: 1.35; border-radius: 8px; } .cp-sec .cl-rows h3 { font-size: clamp(1.4rem, 2.1vw, 2.2rem); } .cl-rows p { margin: 0; line-height: 1.6; }
+
+/* Logo: three pieces of leather */
+.cl-marks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2.6vw, 48px); }
+.cl-marks span { position: relative; display: block; aspect-ratio: 1.5; margin-bottom: 18px; border-radius: 14px; background: url(../assets/images/products/leather-cognac.webp) center / cover; }
+.cl-marks span::after { content: ""; position: absolute; inset: 11px; border: 2px dashed rgba(255, 226, 190, .6); border-radius: 8px; }
+.cl-marks i { position: absolute; right: 13%; bottom: 17%; color: #FFE0BA; font: 700 clamp(.8rem, 1.1vw, 1.15rem)/1 var(--sans); letter-spacing: .06em; text-shadow: 0 -1px 0 rgba(40, 10, 0, .6); } .cl-marks li:nth-child(2) i { right: 0; left: 0; bottom: 42%; text-align: center; font: 600 clamp(1.9rem, 3vw, 3.2rem)/1 var(--serif); }
+.cl-marks p { margin: 6px 0 0; line-height: 1.55; }
+
+/* Before you send */
+.cl-before { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(28px, 5vw, 96px); align-items: center; } .cl-before .lead { margin-top: 14px; }
+.cl-ticks { margin-top: 18px; } .cl-ticks li { position: relative; padding: 10px 0 10px 40px; color: #3A291F; line-height: 1.5; } .cl-ticks li::before { content: ""; position: absolute; left: 4px; top: 12px; width: 20px; height: 11px; border: solid #8A4320; border-width: 0 0 3px 3px; transform: rotate(-45deg); }
+.cl-dates { margin: 0; background: #FFFDFA; border-top: 18px solid #8A4320; border-radius: 10px; } .cl-dates div { display: grid; grid-template-columns: 7.2em 1fr; gap: 16px; padding: clamp(14px, 1.5vw, 24px) clamp(18px, 2vw, 34px); } .cl-dates div + div { border-top: 1px solid rgba(138, 67, 32, .2); }
+.cl-dates dt { font: 600 1.35rem/1.25 var(--serif); color: #8A4320; } .cl-dates dd { margin: 0; color: #4A3A31; line-height: 1.55; }
+.gf-links { margin: clamp(22px, 2.4vw, 38px) 0 0; line-height: 1.7; }
+
+@media (max-width: 900px) {
+  .cl-hero { padding: 28px 0 0; } .cl-hero .cx-copy { max-width: none; } .cl-hero { display: flex; flex-direction: column; } .cl-bg { position: static; order: 2; width: 100%; height: auto; margin-top: 28px; -webkit-mask-image: linear-gradient(transparent, #000 22%); mask-image: linear-gradient(transparent, #000 22%); }
+  .cl-before { grid-template-columns: minmax(0, 1fr); } .cl-labels { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 760px) {
+  .cl-letter ul { columns: 1; } .cl-labels li { padding: 14px; } .cl-labels li::after { height: 28px; margin-top: 12px; } .cp-dark .cl-labels p { min-height: 6em; }
+  .cl-rows li, .cl-rows li:nth-child(even) { grid-template-columns: 112px 1fr; gap: 6px 16px; align-items: start; } .cl-rows figure, .cl-rows li:nth-child(even) figure { order: 0; grid-row: 1 / span 2; aspect-ratio: .95; }
+  .cl-marks { grid-template-columns: minmax(0, 1fr); gap: 24px; } .cl-marks span { aspect-ratio: 2; margin-bottom: 12px; }
+}

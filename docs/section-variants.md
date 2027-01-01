@@ -125,3 +125,19 @@ Similar sections get a different layout on each page. Pick an unused layout for 
 | /corporate-gifts/onboarding-kits | Office or remote | dark, desk panel and a front door (ok-doors) |
 | /corporate-gifts/onboarding-kits | Batches | rows of people (ok-wave) |
 | /corporate-gifts/onboarding-kits | FAQ | two equal columns of cards (cp-faq) |
+| /corporate-gifts/employee-gifts | Hero | photo in an arch with three year coins (eg-hero) |
+| /corporate-gifts/employee-gifts | Why | lines from a speech (eg-speech) |
+| /corporate-gifts/employee-gifts | How it works | dark, four medals on ribbons (eg-medals) |
+| /corporate-gifts/employee-gifts | Tool | plan an anniversary gift (eg-tool) |
+| /corporate-gifts/employee-gifts | Years | photos that grow with the years (eg-years) |
+| /corporate-gifts/employee-gifts | Moments | dark, four cells split by a cross (eg-moments) |
+| /corporate-gifts/employee-gifts | Choice | two rows of leather pieces (eg-choice) |
+| /corporate-gifts/employee-gifts | FAQ | two equal columns of cards (cp-faq) |
+| /corporate-gifts/client-gifts | Hero | dark, photo fading in from the right edge (cl-hero) |
+| /corporate-gifts/client-gifts | Why | letter with a folded corner (cl-letter) |
+| /corporate-gifts/client-gifts | How it works | dark, parcel labels (cl-labels) |
+| /corporate-gifts/client-gifts | Tool | choose a gift and write the card (cl-tool) |
+| /corporate-gifts/client-gifts | Who | wide rows, photo side changes (cl-rows) |
+| /corporate-gifts/client-gifts | Logo | dark, three pieces of leather (cl-marks) |
+| /corporate-gifts/client-gifts | Before you send | ticks beside a list of dates (cl-before) |
+| /corporate-gifts/client-gifts | FAQ | two equal columns of cards (cp-faq) |
