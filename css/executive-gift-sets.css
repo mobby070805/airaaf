@@ -49,6 +49,8 @@
 .es-sizes i { flex: 1; border: 2px dashed rgba(243, 207, 155, .75); border-radius: 6px; background: rgba(164, 83, 42, .55); } .es-sizes i:first-child { flex: 1.5; }
 .es-sizes p { margin: 6px 0 0; line-height: 1.55; min-height: 4.7em; }
 
+.cp-dark .es-lk { color: #F0C79C; }
+
 /* UAE and UK */
 .es-post { display: grid; grid-template-columns: .95fr 1.05fr; gap: clamp(26px, 4.6vw, 90px); align-items: center; }
 .es-post figure { overflow: hidden; aspect-ratio: 1.05; border-radius: 8px; } .es-post .lead { margin-top: 14px; }

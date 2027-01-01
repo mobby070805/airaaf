@@ -193,3 +193,27 @@ Every FAQ question on the site, by page. Check new questions against this list: 
 - Does AIRAAF make onboarding kits for small companies?
 - Can AIRAAF make the same onboarding kit again next year?
 - How early should we ask AIRAAF for onboarding kits?
+
+## /corporate-gifts/employee-gifts (2027-01-01)
+- What are good leather gifts for employees?
+- What is a good gift for a five-year work anniversary?
+- Should the company logo be on an employee gift?
+- Can we give employees a choice of colours?
+- Do employees pay tax on gifts from work?
+- Can AIRAAF press the number of years into the leather?
+- Can AIRAAF make employee gifts through the year as anniversaries come up?
+- Does AIRAAF pack each employee gift separately?
+- How many employee gifts can we order from AIRAAF?
+- Can AIRAAF send employee gifts to the USA and the UK?
+
+## /corporate-gifts/client-gifts (2027-01-01)
+- What is a good thank-you gift for a business client?
+- How much should we spend on a client gift?
+- Should a client gift have our logo on it?
+- When is the best time to send client appreciation gifts?
+- Can we put a handwritten card in each client gift?
+- Can AIRAAF send gifts straight to our clients?
+- Can AIRAAF add each client’s initials?
+- Will AIRAAF keep our client list private?
+- Can AIRAAF make client gifts in our brand colour?
+- Is there a minimum number of client gifts at AIRAAF?
