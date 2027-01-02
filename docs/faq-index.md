@@ -217,3 +217,27 @@ Every FAQ question on the site, by page. Check new questions against this list: 
 - Will AIRAAF keep our client list private?
 - Can AIRAAF make client gifts in our brand colour?
 - Is there a minimum number of client gifts at AIRAAF?
+
+## /categories/leather-accessories/keychains (2027-01-02)
+- Which shape is best for a leather keychain?
+- Can each keychain have a different number or name?
+- What is the difference between a keychain and a key fob?
+- Will a leather keychain change colour?
+- Can you print a full-colour logo on a leather keychain?
+- Does AIRAAF make keychains in a shape we draw?
+- Which rings and clips can AIRAAF fit?
+- Can AIRAAF make keychains that match our wallets or bags?
+- What is the smallest keychain order AIRAAF takes?
+- Can AIRAAF pack keychains one by one?
+
+## /custom-orders (2027-01-02)
+- What counts as a custom leather order?
+- Can you make just one custom leather piece?
+- I can’t draw. Can I still place a custom order?
+- Can you copy a leather product from another brand?
+- How long does a custom leather order take?
+- How does AIRAAF price a custom leather order?
+- Can AIRAAF repair or remake an old leather item?
+- Can I send AIRAAF my own leather or fabric?
+- What happens if the AIRAAF sample isn’t right?
+- Can AIRAAF make more of my custom piece later?

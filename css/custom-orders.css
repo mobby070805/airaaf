@@ -1,0 +1,45 @@
+/* Custom Orders page. Loaded after style.css, category.css and product.css. */
+.co-hero { padding: clamp(28px, 4vw, 72px) 0 clamp(52px, 5.6vw, 104px); background: linear-gradient(rgba(138, 67, 32, .1) 1px, transparent 1px) 0 0 / 100% 34px, linear-gradient(90deg, rgba(138, 67, 32, .1) 1px, transparent 1px) 0 0 / 34px 100%, #FAF3E8; }
+.co-hero h1 { color: #241914; font-size: clamp(2.35rem, 4.3vw, 5rem); } .co-hero h1 em { color: #8A4320; } .co-hero h1 :is(span, em) { text-wrap: balance; } .co-hero .lead { color: #4A3A31; }
+.co-hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: clamp(30px, 6vw, 120px); align-items: center; }
+.co-desk { position: relative; padding-bottom: 7%; } .co-desk > img { display: block; width: 100%; height: auto; aspect-ratio: 1.02; object-fit: cover; object-position: 50% 62%; border-radius: 6px; box-shadow: 0 40px 60px -36px rgba(36, 14, 4, .9); }
+.co-sketch { position: absolute; left: -13%; bottom: 0; width: 44%; padding: 5% 4% 4%; background: #FFFDF8; transform: rotate(-5deg); box-shadow: 0 24px 34px -18px rgba(36, 14, 4, .7); text-align: center; } .co-sketch svg { display: block; width: 100%; height: auto; } .co-sketch span { font: italic 600 clamp(1.05rem, 1.5vw, 1.6rem)/1 var(--serif); color: #57616B; }
+.co-sketch::before { content: ""; position: absolute; top: -13px; left: 34%; width: 32%; height: 26px; background: rgba(226, 190, 130, .75); transform: rotate(3deg); }
+
+/* the bag drawn four ways */
+.pencil path { fill: none; stroke: #57616B; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; } .pencil path:last-child { stroke-width: 1.2; opacity: .6; }
+.cut path { fill: #EBD9BD; stroke: #6B4A30; stroke-width: 2; stroke-dasharray: 9 5; } .dim { fill: none; stroke: #C99A5B; stroke-width: 2.5; } .han { fill: none; stroke: #7A3A1B; stroke-width: 13; } .dash { fill: none; stroke: #FFE6C6; stroke-width: 2; stroke-dasharray: 7 6; } .lock { fill: #D9B26C; }
+
+/* Why: a book of swatches */
+.co-swatch { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; filter: drop-shadow(0 26px 26px rgba(48, 25, 12, .35)); }
+.co-swatch li { --z: 11px; padding: clamp(84px, 8vw, 130px) clamp(18px, 2vw, 34px) clamp(34px, 3vw, 52px); background: #A4532A; -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(2 * var(--z)) 100%; mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / calc(2 * var(--z)) 100%; }
+.co-swatch li:nth-child(1) { background: radial-gradient(circle 11px at 50% 40px, #FBF3EA 96%, transparent), #C08650; } .co-swatch li:nth-child(2) { background: radial-gradient(circle 11px at 50% 40px, #FBF3EA 96%, transparent), #97481F; margin-top: 18px; } .co-swatch li:nth-child(3) { background: radial-gradient(circle 11px at 50% 40px, #FBF3EA 96%, transparent), #6B2027; margin-top: 4px; } .co-swatch li:nth-child(4) { background: radial-gradient(circle 11px at 50% 40px, #FBF3EA 96%, transparent), #3A2216; margin-top: 24px; }
+.cp-sec .co-swatch :is(h3, p) { color: #FFF6EA; } .cp-sec .co-swatch li:nth-child(1) :is(h3, p) { color: #241208; } .co-swatch p { margin: 8px 0 0; line-height: 1.55; }
+
+/* How: four frames */
+.co-frames { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 30px); }
+.co-frames svg { display: block; width: 100%; height: auto; margin-bottom: 18px; padding: 9%; background: #F8EFE2; border-radius: 4px; } .co-frames p { margin: 6px 0 0; line-height: 1.5; }
+
+/* Tool: a paper brief */
+.co-tool .sh { fill: rgba(60, 28, 10, .25); } .co-tool .pp { fill: #FFFDF8; } .co-tool .rule { stroke: #D9C7AE; stroke-width: 2; } .co-tool .clip { fill: #C99A5B; }
+.co-tool text { letter-spacing: 0; text-anchor: start; } .co-tool .ti { fill: #241914; font: 600 40px/1 var(--serif); } .co-tool .la { fill: #6A5546; font: 500 16px/1 var(--sans); } .co-tool .va { fill: #8A4320; font: italic 600 30px/1 var(--serif); text-anchor: end; }
+
+/* Details: notes on a sketch */
+.co-plan { display: grid; grid-template-columns: .72fr 1.28fr; gap: clamp(26px, 4.6vw, 88px); align-items: center; } .co-plan .lead { margin-top: 14px; }
+.co-sheet { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(16px, 2.6vw, 48px); align-items: center; padding: clamp(18px, 2.6vw, 48px); background: repeating-linear-gradient(#FFFDF8 0 37px, #ECEDEA 37px 38px); box-shadow: 0 30px 46px -32px rgba(48, 25, 12, .9); transform: rotate(.6deg); } .co-sheet svg { width: 100%; height: auto; }
+.co-sheet li { padding: 9px 0; color: #3A3F45; line-height: 1.45; } .co-sheet b { display: block; font: italic 600 1.55rem/1.1 var(--serif); color: #8A4320; }
+
+/* Range: one large sentence */
+.co-say { max-width: 1180px; } .co-say .big { margin: clamp(16px, 2vw, 32px) 0; font: 500 clamp(1.7rem, 3.3vw, 3.6rem)/1.25 var(--serif); color: #241914; text-wrap: pretty; } .co-say .big a { color: #8A4320; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .16em; } .co-say .big a:hover { color: #241914; } .co-say .sm { max-width: 48em; margin: 0; line-height: 1.65; }
+
+/* Compare: how full the square is */
+.co-three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3.4vw, 64px); } .co-three span { display: block; height: clamp(90px, 9vw, 150px); margin-bottom: 20px; border: 2px dashed rgba(240, 199, 156, .7); border-radius: 8px; background: linear-gradient(#C27B45, #A4532A) left / var(--w) 100% no-repeat; } .co-three li:nth-child(1) { --w: 18%; } .co-three li:nth-child(2) { --w: 72%; } .co-three li:nth-child(3) { --w: 100%; }
+.co-three p { margin: 8px 0 10px; line-height: 1.55; } .co-three .text-link { color: #F0C79C; }
+
+@media (max-width: 900px) {
+  .co-hero-grid, .co-plan { grid-template-columns: minmax(0, 1fr); } .co-desk { width: min(88%, 560px); margin-left: auto; } .co-swatch { grid-template-columns: 1fr 1fr; row-gap: 14px; } .co-swatch li:nth-child(n) { margin-top: 0; } .co-frames { grid-template-columns: 1fr 1fr; row-gap: 28px; }
+}
+@media (max-width: 760px) {
+  .co-swatch li { padding: 66px 18px 30px; } .co-swatch p { font-size: .97rem; } .co-sheet { grid-template-columns: minmax(0, 1fr); } .co-sheet svg { width: 66%; margin: 0 auto; }
+  .co-three { grid-template-columns: minmax(0, 1fr); gap: 26px; } .co-three span { height: 56px; margin-bottom: 14px; }
+}
