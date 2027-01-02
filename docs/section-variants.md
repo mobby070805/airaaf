@@ -141,3 +141,19 @@ Similar sections get a different layout on each page. Pick an unused layout for 
 | /corporate-gifts/client-gifts | Logo | dark, three pieces of leather (cl-marks) |
 | /corporate-gifts/client-gifts | Before you send | ticks beside a list of dates (cl-before) |
 | /corporate-gifts/client-gifts | FAQ | two equal columns of cards (cp-faq) |
+| /categories/leather-accessories/keychains | Hero | light, drawn wooden key rack with four keychains (kc-hero) |
+| /categories/leather-accessories/keychains | Why | four large keys (kc-keys) |
+| /categories/leather-accessories/keychains | How it works | dark, steps as links of a chain (kc-chain) |
+| /categories/leather-accessories/keychains | Tool | choose shape, ring or clip, leather, letters (kc-tool) |
+| /categories/leather-accessories/keychains | Close-up | round photo with two notes on each side (kc-close) |
+| /categories/leather-accessories/keychains | Logo | a clear logo beside a crowded one (kc-logo) |
+| /categories/leather-accessories/keychains | Uses | dark, hotel key boxes (kc-rooms) |
+| /categories/leather-accessories/keychains | FAQ | two equal columns of cards (cp-faq) |
+| /custom-orders | Hero | graph paper, photo with a taped sketch (co-hero) |
+| /custom-orders | Why | book of zigzag-cut leather swatches (co-swatch) |
+| /custom-orders | How it works | dark, one bag drawn in four stages (co-frames) |
+| /custom-orders | Tool | paper brief that fills in (co-tool) |
+| /custom-orders | Details | lined sheet with a sketch and notes (co-plan) |
+| /custom-orders | Range | one large sentence with links (co-say) |
+| /custom-orders | Compare | dark, three bars filled to different widths (co-three) |
+| /custom-orders | FAQ | two equal columns of cards (cp-faq) |
